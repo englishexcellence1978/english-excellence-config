@@ -9,6 +9,15 @@
       "visible": true
     },
     {
+      "id": "eprep_pretest",
+      "name": "e-Prep Pre-test",
+      "subtitle": "แอปฝึกทำข้อสอบ Pre-test โรงเรียนดัง",
+      "packageId": "com.englishexcellence.epreppretest",
+      "playStoreUrl": "",
+      "visible": false,
+      "color": "#8B5A2E"
+    },
+    {
       "id": "evocab",
       "name": "Vocab Master",
       "subtitle": "แอปฝึกคำศัพท์ภาษาอังกฤษ",
@@ -58,7 +67,7 @@
       "visible": true,
       "color": "#028603"
     },
-        {
+    {
       "id": "eprep_pk",
       "name": "e-Prep ภาค ก",
       "subtitle": "แอปฝึกทำข้อสอบ ภาค ก วิชาภาษาอังกฤษ",
